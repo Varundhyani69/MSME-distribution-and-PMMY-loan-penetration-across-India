@@ -1,13 +1,28 @@
+# MSME Distribution & PMMY Loan Penetration Analysis (Power BI)
 
-1) To analyze the geographic distribution of MSMEs across Indian states and districts.
+## 📌 Project Overview
+This project presents a comprehensive **Power BI–based analytical study** of **Micro, Small, and Medium Enterprises (MSMEs)** in India, combined with **population normalization** and **Pradhan Mantri Mudra Yojana (PMMY)** loan data.
 
-2) To examine the sectoral composition of MSMEs based on enterprise type (Micro, Small, Medium).
+The goal is to move beyond raw counts and provide **fair, population-adjusted insights** into:
+- MSME distribution
+- Enterprise composition
+- Loan penetration
+- Disbursement effectiveness
 
-3) To evaluate the penetration and effectiveness of Mudra loan disbursements across states over the last five years.
+The dashboard is designed as an **interactive decision-support tool** rather than a static report.
 
-4) To assess MSME and loan penetration relative to district-level population.
+---
 
-5) To build an interactive Power BI dashboard that integrates MSME, population, and PMMY loan data for cross-filtering and decision insights.
+## 🎯 Project Objectives
+1. Analyze the **geographic distribution** of MSMEs across Indian states and districts  
+2. Examine **sectoral composition** of MSMEs (Micro, Small, Medium)  
+3. Evaluate **PMMY loan penetration and disbursement efficiency** over multiple years  
+4. Normalize MSME and loan metrics relative to **district-level population**  
+5. Build an **interactive Power BI dashboard** enabling cross-filtering and insight-driven analysis  
+
+---
+
+## 🗂️ Repository Structure
 
 ├── data/
 │ ├── raw/ # Original datasets from government portals
